@@ -3,3 +3,8 @@
 
 # APK compilados
 *.apk
+
+# Informes académicos (quedan solo en local)
+*.docx
+*.pdf
+*.pptx
